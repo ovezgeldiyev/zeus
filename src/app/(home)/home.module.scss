@@ -1,0 +1,253 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.hero {
+  position: relative;
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    img {
+      @include fullImage;
+    }
+  }
+  &__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    z-index: 1;
+    img {
+      @include fullImage;
+    }
+  }
+  &__logo {
+    position: absolute;
+    top: 40px;
+    right: 44px;
+    width: 14%;
+    display: flex;
+    z-index: 4;
+    img {
+      width: 100%;
+      height: auto;
+    }
+  }
+  &__inner {
+    position: relative;
+    z-index: 3;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 16px 4% 0 6%;
+  }
+  &Spin {
+    width: 49%;
+    display: flex;
+    align-self: center;
+    position: relative;
+    padding-top: 9%;
+    &__top {
+      position: absolute;
+      width: 55%;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      display: flex;
+      z-index: 2;
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+    &__wheel {
+      width: 100%;
+      display: flex;
+      position: relative;
+      div {
+        width: 100%;
+      }
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+    &__button {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 33%;
+      display: flex;
+      transform: translate(-50%, -50%);
+      cursor: pointer;
+      background: transparent;
+      cursor: pointer;
+      &:hover {
+        img {
+          transform: scale(1.05);
+        }
+      }
+      img {
+        width: 100%;
+        height: auto;
+        transition: 0.3s ease;
+      }
+    }
+  }
+  &Image {
+    width: 49.5%;
+    display: flex;
+    img {
+      width: 100%;
+      height: auto;
+    }
+  }
+  &Main {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 4% 0 3%;
+    &.big {
+      .heroMain {
+        &__win {
+          width: 55%;
+          margin-bottom: 2%;
+        }
+        &__button {
+          width: 34%;
+        }
+      }
+    }
+    &__win {
+      width: 54%;
+      display: flex;
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+    &__button {
+      width: 31%;
+      display: flex;
+      background: transparent;
+      cursor: pointer;
+      &:hover {
+        img {
+          transform: scale(1.05);
+        }
+      }
+      img {
+        width: 100%;
+        height: auto;
+        transition: 0.3s ease;
+      }
+    }
+  }
+}
+// 1720px
+@include xxxxxxlg-xxxxxxxlg {
+  .hero {
+    &__inner {
+      padding: 12px 2% 0 2%;
+    }
+    &__logo {
+      top: 30px;
+      right: 30px;
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .hero {
+    &__logo {
+      top: 20px;
+      right: 15px;
+      width: 132px;
+    }
+    &__inner {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 100px 20px 60px;
+    }
+    &Spin {
+      width: 70%;
+      padding-top: 14%;
+      &__wheel {
+        margin-bottom: 35px;
+      }
+      &__button {
+        position: static;
+        width: 35%;
+        transform: translate(0);
+      }
+    }
+    &Main {
+      &.big {
+        .heroMain {
+          &__win {
+            width: 75%;
+          }
+          &__button {
+            width: 40%;
+          }
+        }
+      }
+      &__win {
+        width: 70%;
+      }
+      &__button {
+        width: 38%;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .hero {
+    &__inner {
+      justify-content: flex-start;
+      padding: 110px 20px 30px;
+    }
+    &Spin {
+      width: 100%;
+      margin-bottom: 30px;
+      padding-top: 20%;
+      &__button {
+        width: 60%;
+      }
+      &__wheel {
+        margin: 0;
+      }
+    }
+    &Main {
+      padding: 0 30px;
+      &.big {
+        .heroMain {
+          &__win {
+            width: 100%;
+            margin-bottom: 40px;
+          }
+          &__button {
+            width: 74%;
+          }
+        }
+      }
+      &__win {
+        width: 100%;
+        margin-bottom: 30px;
+      }
+      &__button {
+        width: 64%;
+      }
+    }
+  }
+}

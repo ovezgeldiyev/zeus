@@ -1,0 +1,10 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.main {
+  overflow: hidden;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+}
